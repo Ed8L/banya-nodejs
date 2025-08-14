@@ -1,0 +1,832 @@
+[
+  {
+    "text": "{name} moves like they’re in slow motion even when standing still.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s Wi-Fi is faster than their reflexes.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} could get lost inside a one-room apartment.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} treats instructions like abstract art.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s life motto seems to be 'maybe later'.",
+    "used": true,
+    "target_name": null
+  },
+  {
+    "text": "{name} has more tabs open in their brain than in Chrome.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} could trip over a shadow.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s snack game is stronger than their work ethic.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} once tried to run a marathon on autopilot.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s energy level is patented under 'minimal'.",
+    "used": true,
+    "target_name": null
+  },
+  {
+    "text": "{name} overthinks so much, even the universe sighs.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s playlist could be a full course of random sounds.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} gets excited by the promise of naps.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s ideas need a GPS to find the point.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} makes procrastination an Olympic sport.",
+    "used": true,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s attention span has frequent flyer miles.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s coffee consumption could power a small city.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} could forget what day it is even if the calendar yelled.",
+    "used": true,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s sense of direction is abstract at best.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} treats 'later' as a valid timestamp.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s phone battery lasts longer than their focus.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} could take a nap in a hurricane.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s 'five more minutes' is a legendary saga.",
+    "used": true,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s life is like buffering with dramatic music.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} could turn a simple chore into a quest for adventure.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s humor is like hidden treasure… sometimes even they can’t find it.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s Wi-Fi signal could be jealous of their connection issues.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} is like a slow-loading app you can’t uninstall.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s brain has a snooze button installed.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} could forget to blink if no one reminded them.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s multitasking is mostly switching between daydreams.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} has the timing of a confused rooster.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s life hacks are mostly 'oops, try again'.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} could trip over a wireless signal.",
+    "used": true,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s imagination runs marathons while their legs stay put.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s deadlines have abandonment issues.",
+    "used": true,
+    "target_name": null
+  },
+  {
+    "text": "{name} could spend hours thinking about what to eat for five minutes.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s coffee mug is a motivational speech in disguise.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} could get lost in a revolving door.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s memory is like a sieve with style.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s energy is powered by wishful thinking.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s laptop is working harder than they are.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s planning is mostly doodles and vibes.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} could be late to their own surprise party.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s snack drawer has better organization than their life.",
+    "used": true,
+    "target_name": null
+  },
+  {
+    "text": "{name} could take a scenic route in a straight line.",
+    "used": true,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s jokes are like Wi-Fi signals: spotty but appreciated.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} could forget to wear socks if the shoes reminded them.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s life is like a puzzle missing a few pieces.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} could turn a straight path into a zigzag adventure.",
+    "used": true,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s coffee is the most reliable thing they own.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s to-do list files for early retirement.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} could sleep through a marching band.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s browser history is a labyrinth of mysteries.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s 'just one episode' is a full-season commitment.",
+    "used": true,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s attention span is trending downward like stock prices.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s alarm clock has filed a restraining order.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} could write a book titled 'Procrastination: A Memoir'.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s sense of urgency has a snooze button.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} could confuse a compass with a magic wand.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s workspace is a tribute to organized chaos.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s ideas are like clouds — sometimes dark, mostly fluffy.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} could take a nap in a power outage.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s timing is questionable even for jokes.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s life story could be a slow-loading webpage.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} could forget the punchline to their own joke.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s optimism has Wi-Fi-level connectivity issues.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s energy is like a low-battery warning — always urgent but brief.",
+    "used": true,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s motivational speeches last about three sentences.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} could get lost while following GPS instructions.",
+    "used": true,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s attention span is a limited edition.",
+    "used": true,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s life hacks mostly involve 'don’t bother'.",
+    "used": true,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s coffee breaks are legendary in length.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} could trip while standing still.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s daydreams are professionally scheduled.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s snacks disappear faster than their focus.",
+    "used": true,
+    "target_name": null
+  },
+  {
+    "text": "{name} could make a snail feel rushed.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s enthusiasm is sporadic but memorable.",
+    "used": true,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s sense of direction is a mystery to themselves.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} could be late to the future.",
+    "used": true,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s creativity sometimes takes a nap mid-thought.",
+    "used": true,
+    "target_name": null
+  },
+  {
+    "text": "{name} could misplace their own shadow.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s humor is like a rare collectible: appreciated by few.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} could lose a staring contest with a mirror.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s patience has an early retirement plan.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} could confuse a straight road for a labyrinth.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s life motto seems to be 'maybe later'.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s multitasking is mostly imagining being productive.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} could nap through a rock concert.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s coffee is stronger than their resolve.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} could take an accidental scenic tour in a hallway.",
+    "used": true,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s attention span is shorter than a vine video.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} could forget to breathe if reminded.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s snacks are faster than their energy.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s motivation is like Wi-Fi: strong in theory.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s work ethic is mostly theoretical.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} could turn a short walk into a life story.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s humor is like a hidden gem — rare but shiny.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} could misplace water if left unsupervised.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s creativity naps as often as they do.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} could get lost in a paper bag.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s attention span has a limited warranty.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} could confuse a traffic light with art.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s life hacks are mostly improvisations.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s energy peaks after sunset.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} could sleep through a fire alarm.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s humor has occasional Wi-Fi outages.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} could lose a shadow in broad daylight.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s focus has frequent coffee breaks.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} could turn a straight path into a scenic route.",
+    "used": true,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s optimism sometimes needs a map.",
+    "used": true,
+    "target_name": null
+  },
+  {
+    "text": "{name} could forget their own reflection if left alone.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s motivation is often on airplane mode.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} could trip while sitting down.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s daydreams are professional-level procrastination.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} could misplace their own shoes while wearing them.",
+    "used": true,
+    "target_name": null
+  },
+  {
+    "text": "{name} has the natural charisma of a default PowerPoint template.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} even the alarm clock is tired of waking you up.",
+    "used": true,
+    "target_name": null
+  },
+  {
+    "text": "{name} is living proof that procrastination can be a full-time job.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} doesn’t make typos — the keyboard just gives up mid-sentence.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s favorite exercise is running out of excuses.",
+    "used": true,
+    "target_name": null
+  },
+  {
+    "text": "{name} could get lost in their own backyard.",
+    "used": true,
+    "target_name": null
+  },
+  {
+    "text": "{name} is only committed to buffering.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} treats Google like a personal diary.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} will find the scenic route if there’s a wrong way to do something.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} thinks low effort is a personality type.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s confidence runs out faster than a phone battery at 1%.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} is basically a software update — improving but no one notices.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s spirit animal is a loading icon.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} once tried to use two coupons at a self-checkout.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s playlists have no direction and questionable transitions.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} could fall asleep in the middle of a roller coaster.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} talks in … like life is a constant dramatic pause.",
+    "used": true,
+    "target_name": null
+  },
+  {
+    "text": "{name} is the human version of an expired coupon — still around but not useful.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} treats deadlines like friendly suggestions.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} could spend 30 minutes looking for the TV remote while holding it.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}, even autocorrect has given up trying to understand.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s backup plan needs a backup plan.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} would still be stuck on the tutorial if life were a video game.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s overthinking is their cardio.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s hair has more volume than their life story.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} makes just five more minutes feel like a legal time unit.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} has two speeds: slow and slower.",
+    "used": true,
+    "target_name": null
+  },
+  {
+    "text": "{name} is so laid-back they’d be horizontal.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} stares at the fridge like it’s going to give life advice.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} could trip over a wireless connection.",
+    "used": true,
+    "target_name": null
+  },
+  {
+    "text": "{name} lives by the motto We’ll see.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} inspires mainly as a cautionary tale.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} turns simple tasks into epic quests.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s attention span is shorter than a TikTok video.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} treats instructions like polite suggestions.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} could lose a race against a snail on vacation.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s Wi-Fi is faster than their decision-making.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} thinks multitasking means procrastinating in two different ways.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} waits for motivation like it’s a pizza delivery.",
+    "used": true,
+    "target_name": null
+  },
+  {
+    "text": "{name} somehow makes before noon feel like too early.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s phone has more storage space than their memory.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s coffee needs coffee.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name}’s approach to work is like a suspense movie — lots of build-up no ending.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} takes break time very seriously even during work.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} moves like they’re buffering.",
+    "used": true,
+    "target_name": null
+  },
+  {
+    "text": "{name} turns every group project into a solo mission for someone else.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} could forget their own birthday if the cake didn’t remind them.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} has the energy of a Monday morning.",
+    "used": false,
+    "target_name": null
+  },
+  {
+    "text": "{name} makes running late look like a lifestyle choice.",
+    "used": true,
+    "target_name": null
+  },
+  {
+    "text": "{name} is the human equivalent of background noise",
+    "used": true,
+    "target_name": null
+  }
+]
